@@ -6,6 +6,9 @@ MY portfolio website.
 Welcome to **M_Creation**, the Demo portfolio website.
 This site is a showcase of creativity, code, and curiosity— *designed to impress and built to inspire*.
 
+Description:
+
+This website is a practice portfolio project created for learning and demonstration purposes. All information and data displayed are sample content and may not be accurate or real. This project is not intended to mislead, impersonate, or deceive anyone.
 
 🔗 Live Website
 
